@@ -1,8 +1,7 @@
 import { useState } from "react";
 
 const NUMBERS = [
-  { number: "919081774674", label: "Kapil Pandya" },
-  { number: "916359255655", label: "Official" },
+  { number: "916359255655", label: "Atharva Enterprise (Kapil Pandya)" },
 ];
 const MESSAGE = "Hello! I'm interested in your raw materials. Please share details.";
 
